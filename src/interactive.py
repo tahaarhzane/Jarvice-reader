@@ -418,18 +418,23 @@ class JarviceTUI:
         speed = self.select_speed()
         config.speed = speed
 
-        # Sélectionner le format de sortie
-        console.print("\n")
-        output_format = self.select_output_format()
+        # Sélectionner le format de sortie SEULEMENT si plusieurs chapitres
+        output_format = None
+        chapter_count = len(chapters) if chapters else (len(self.current_chapters) if convert_all else 1)
+
+        if chapter_count > 1:
+            console.print("\n")
+            output_format = self.select_output_format()
 
         # Résumer
         console.print("\n")
+        format_display = 'Fichier unique' if output_format == 'single' else ('Fichiers séparés' if chapter_count > 1 else 'Un seul fichier')
         console.print(Panel(
             f"[bold]Fichier:[/bold] {file_path.name}\n"
             f"[bold]Voix:[/bold] {voice}\n"
             f"[bold]Qualité:[/bold] {quality}\n"
             f"[bold]Vitesse:[/bold] {speed}x\n"
-            f"[bold]Format:[/bold] {'Fichier unique' if output_format == 'single' else 'Fichiers séparés'}\n"
+            f"[bold]Format:[/bold] {format_display}\n"
             f"[bold]Chapitres:[/bold] {'Tous' if convert_all else ', '.join(map(str, chapters))}",
             title="📋 Résumé de la conversion",
             border_style="green"
@@ -450,7 +455,8 @@ class JarviceTUI:
 
         with console.status("[bold cyan]🎙️ Conversion en cours...", spinner="dots"):
             pipeline = ConversionPipeline(config, file_path)
-            pipeline.run(chapters=chapters, convert_all=convert_all, single_file=output_format == 'single')
+            single_file_mode = output_format == 'single' if output_format else False
+            pipeline.run(chapters=chapters, convert_all=convert_all, single_file=single_file_mode)
 
         console.print("\n[bold green]✅ Conversion terminée![/bold green]")
         console.print(f"📁 Fichiers sauvegardés dans: {config.output_dir}")
