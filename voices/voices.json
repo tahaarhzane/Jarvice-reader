@@ -1,0 +1,111 @@
+"""
+Metadata for voices
+"""
+{
+  "catalog_version": "1.0",
+  "last_updated": "2026-01-03",
+  "total_voices": 11,
+  "voices": [
+    {
+      "id": "af_heart",
+      "name": "Heart (AF)",
+      "gender": "female",
+      "language": "en",
+      "style": "warm, narrative",
+      "sample_rate": 24000,
+      "description": "Voix féminine chaleureuse, idéale pour la narration de livres",
+      "recommended": true
+    },
+    {
+      "id": "af_sky",
+      "name": "Sky (AF)",
+      "gender": "female",
+      "language": "en",
+      "style": "clear, professional",
+      "sample_rate": 24000,
+      "description": "Voix féminine claire et professionnelle"
+    },
+    {
+      "id": "af_bella",
+      "name": "Bella (AF)",
+      "gender": "female",
+      "language": "en",
+      "style": "soft, gentle",
+      "sample_rate": 24000,
+      "description": "Voix féminine douce et agréable"
+    },
+    {
+      "id": "af_sarah",
+      "name": "Sarah (AF)",
+      "gender": "female",
+      "language": "en",
+      "style": "energetic, young",
+      "sample_rate": 24000,
+      "description": "Voix féminine énergique et jeune"
+    },
+    {
+      "id": "am_adam",
+      "name": "Adam (AM)",
+      "gender": "male",
+      "language": "en",
+      "style": "deep, authoritative",
+      "sample_rate": 24000,
+      "description": "Voix masculine profonde et autoritaire"
+    },
+    {
+      "id": "am_michael",
+      "name": "Michael (AM)",
+      "gender": "male",
+      "language": "en",
+      "style": "neutral, clear",
+      "sample_rate": 24000,
+      "description": "Voix masculine neutre et claire"
+    },
+    {
+      "id": "am_leo",
+      "name": "Leo (AM)",
+      "gender": "male",
+      "language": "en",
+      "style": "friendly, warm",
+      "sample_rate": 24000,
+      "description": "Voix masculine amicale et chaleureuse"
+    },
+    {
+      "id": "bf_emma",
+      "name": "Emma (BF)",
+      "gender": "female",
+      "language": "en",
+      "style": "british, refined",
+      "sample_rate": 24000,
+      "description": "Voix féminine britannique raffinée"
+    },
+    {
+      "id": "bf_isabella",
+      "name": "Isabella (BF)",
+      "gender": "female",
+      "language": "en",
+      "style": "british, elegant",
+      "sample_rate": 24000,
+      "description": "Voix féminine britannique élégante"
+    },
+    {
+      "id": "bm_george",
+      "name": "George (BM)",
+      "gender": "male",
+      "language": "en",
+      "style": "british, distinguished",
+      "sample_rate": 24000,
+      "description": "Voix masculine britannique distinguée"
+    },
+    {
+      "id": "bm_lewis",
+      "name": "Lewis (BM)",
+      "gender": "male",
+      "language": "en",
+      "style": "british, clear",
+      "sample_rate": 24000,
+      "description": "Voix masculine britannique claire"
+    }
+  ],
+  "notes": "Les voix sont automatiquement téléchargées par Kokoro lors de la première utilisation"
+}

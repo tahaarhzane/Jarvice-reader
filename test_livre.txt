@@ -1,0 +1,11 @@
+Chapitre 1: Le Debut
+
+Ceci est un fichier de test pour Jarvice Reader. Ce systeme permet de convertir des livres en audiobooks en utilisant le modele TTS Kokoro-82M.
+
+Le projet est optimise pour les cartes graphiques NVIDIA RTX 4070 Super avec CUDA 12.1.
+
+Chapitre 2: Les Fonctionnalites
+
+Jarvice Reader supporte plusieurs formats de fichiers incluant les fichiers texte et PDF. Il detecte automatiquement les chapitres et permet de convertir uniquement les sections desirees.
+
+La conversion est rapide et efficace, grace a l'acceleration GPU et au traitement par lots.

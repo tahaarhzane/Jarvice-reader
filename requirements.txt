@@ -1,0 +1,49 @@
+# ============================================
+# Jarvice Reader - Requirements
+# Python 3.10+ required
+# CUDA 12.1+ required for GPU acceleration
+# ============================================
+
+# Core TTS Engine
+kokoro>=0.9.2
+# Note: PyTorch with CUDA should be installed separately
+# Install with: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+soundfile>=0.12.1
+numpy>=1.24.0,<2.0.0
+
+# PDF Processing
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+
+# Text Processing
+chardet>=5.2.0
+langdetect>=1.0.9
+regex>=2023.0.0
+python-magic-bin>=0.4.14; platform_system=="Windows"
+
+# CLI & Interface
+click>=8.1.0
+rich>=13.0.0
+tqdm>=4.66.0
+questionary>=2.0.0
+
+# Audio Processing
+pydub>=0.25.1
+scipy>=1.11.0
+
+# Configuration & Utils
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+toml>=0.10.2
+
+# Development & Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Optional: MP3 Export
+# Note: Requires ffmpeg installed on system
+# Windows: winget install ffmpeg
