@@ -283,36 +283,18 @@ class AudioManager:
 
 ### Interactive Mode
 
-<!-- TODO: Add screenshot of interactive interface -->
-<!--
-<p align="center">
-  <img src="docs/screenshots/interactive_mode.png" alt="Interactive Mode Screenshot" width="800">
-  <br>
-  <em>Beautiful terminal UI for file selection and configuration</em>
-</p>
--->
+<img width="1279" height="528" alt="image" src="https://github.com/user-attachments/assets/970dce8c-889a-4d88-ae8e-35b1bb552feb" />
+
 
 ### Chapter Detection
 
-<!-- TODO: Add screenshot showing detected chapters -->
-<!--
-<p align="center">
-  <img src="docs/screenshots/chapter_detection.png" alt="Chapter Detection" width="800">
-  <br>
-  <em>Automatic chapter detection with word counts and duration estimates</em>
-</p>
--->
+<img width="1510" height="867" alt="image" src="https://github.com/user-attachments/assets/0ac27841-ea01-4a2b-a687-32ff7c4ff401" />
+
 
 ### Conversion Progress
 
-<!-- TODO: Add screenshot showing conversion in progress -->
-<!--
-<p align="center">
-  <img src="docs/screenshots/conversion_progress.png" alt="Conversion Progress" width="800">
-  <br>
-  <em>Real-time conversion progress with CUDA utilization</em>
-</p>
--->
+<img width="1598" height="995" alt="image" src="https://github.com/user-attachments/assets/b1699ba5-3881-4bca-bb7a-3e3bee44f155" />
+
 
 ---
 
