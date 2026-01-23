@@ -258,10 +258,10 @@ class KokoroEngine:
         Returns:
             List[str]: IDs des voix Kokoro
         """
-        # Voix officielles Kokoro v1.0
+        # Voix officielles Kokoro v1.0 (mises à jour pour correspondre au repo HuggingFace)
         return [
-            'af_heart', 'af_sky', 'af_bella', 'af_sarah',
-            'am_adam', 'am_michael', 'am_leo',
+            'af', 'af_sky', 'af_bella', 'af_nicole', 'af_sarah',
+            'am_adam', 'am_michael',
             'bf_emma', 'bf_isabella',
             'bm_george', 'bm_lewis'
         ]

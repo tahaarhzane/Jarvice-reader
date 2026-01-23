@@ -4,16 +4,16 @@ Metadata for voices
 {
   "catalog_version": "1.0",
   "last_updated": "2026-01-03",
-  "total_voices": 11,
+  "total_voices": 10,
   "voices": [
     {
-      "id": "af_heart",
-      "name": "Heart (AF)",
+      "id": "af",
+      "name": "Default American Female",
       "gender": "female",
       "language": "en",
       "style": "warm, narrative",
       "sample_rate": 24000,
-      "description": "Voix féminine chaleureuse, idéale pour la narration de livres",
+      "description": "Voix féminine par défaut, idéale pour la narration de livres",
       "recommended": true
     },
     {
@@ -62,13 +62,13 @@ Metadata for voices
       "description": "Voix masculine neutre et claire"
     },
     {
-      "id": "am_leo",
-      "name": "Leo (AM)",
-      "gender": "male",
+      "id": "af_nicole",
+      "name": "Nicole (AF)",
+      "gender": "female",
       "language": "en",
-      "style": "friendly, warm",
+      "style": "calm, expressive",
       "sample_rate": 24000,
-      "description": "Voix masculine amicale et chaleureuse"
+      "description": "Voix féminine calme et expressive"
     },
     {
       "id": "bf_emma",
